@@ -1,0 +1,30 @@
+{
+  "dataset": {
+    "rows": 23761,
+    "columns": 13,
+    "feature_columns": [
+      "brand",
+      "country",
+      "rating_count",
+      "year",
+      "mainaccord1",
+      "mainaccord2",
+      "mainaccord3",
+      "mainaccord4",
+      "mainaccord5"
+    ],
+    "high_rating_rule": "rating_value >= 4.0"
+  },
+  "gender_model": {
+    "algorithm": "RandomForestClassifier",
+    "test_accuracy": 0.7113,
+    "test_f1_macro": 0.6899
+  },
+  "high_rating_model": {
+    "algorithm": "LogisticRegression",
+    "test_accuracy": 0.6829,
+    "test_f1": 0.6765,
+    "test_roc_auc": 0.746
+  },
+  "note": "Saved .pkl files include fitted preprocessing inside each pipeline."
+}
